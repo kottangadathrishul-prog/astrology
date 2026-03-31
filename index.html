@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrology Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="page active" id="loginPage">
+    <div class="card">
+        <h2>Login with Email</h2>
+        <input type="email" id="email" placeholder="Enter Email" required>
+        <button onclick="login()">Login</button>
+    </div>
+</div>
+
+<!-- BOOKING PAGE -->
+<div class="page" id="bookingPage">
+    <div class="card">
+        <h2>🌟 Astrology Service Booking 🌟</h2>
+
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="date" id="dob">
+
+        <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <input type="tel" id="phone" placeholder="Phone Number">
+
+        <h3>Select Service</h3>
+        <label><input type="radio" name="service" value="Palm Reading ₹100"> Palm Reading ₹100</label>
+        <label><input type="radio" name="service" value="Career ₹100"> Career ₹100</label>
+        <label><input type="radio" name="service" value="Love ₹750"> Love ₹750</label>
+        <label><input type="radio" name="service" value="Premium ₹1000"> Premium ₹1000</label>
+
+        <button onclick="goPayment()">Proceed to Payment</button>
+    </div>
+</div>
+
+<!-- PAYMENT PAGE -->
+<div class="page" id="paymentPage">
+    <div class="card">
+        <h2>💳 Payment</h2>
+
+        <p>📞 9148026592</p>
+        <p>💸 UPI: w902796@oksbi</p>
+
+        <img class="qr"
+        src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=w902796@oksbi&pn=Deepak%20Acharya"
+        alt="QR">
+
+        <input type="file" id="paymentScreenshot" accept="image/*">
+
+        <button onclick="submitBooking()">Confirm Booking</button>
+    </div>
+</div>
+
+<!-- ADMIN PAGE -->
+<div class="page" id="adminPage">
+    <div class="card">
+        <h2>📋 Admin Panel</h2>
+        <button onclick="loadBookings()">Load All Bookings</button>
+        <div id="bookingList"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

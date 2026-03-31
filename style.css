@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.page{
+    display:none;
+    width:100%;
+    max-width:650px;
+}
+
+.active{
+    display:block;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+input,select,button{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    background:#667eea;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5563c1;
+}
+
+.qr{
+    width:200px;
+    display:block;
+    margin:20px auto;
+}
+
+#bookingList{
+    margin-top:20px;
+    line-height:1.8;
+}
